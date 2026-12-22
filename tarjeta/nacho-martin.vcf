@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Martín;Nacho;;;
+FN:Nacho Martín
+ORG:Testigo Studio
+TITLE:Rodaje y edición de vídeo
+TEL;TYPE=WORK,VOICE:+34689872037
+EMAIL;TYPE=WORK:info@testigostudio.com
+URL:https://testigostudio.com
+URL:https://instagram.com/testigo_studio
+END:VCARD

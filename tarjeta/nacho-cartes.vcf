@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Cartes;Nacho;;;
+FN:Nacho Cartes
+ORG:Testigo Studio
+TITLE:Socio y fotógrafo
+TEL;TYPE=WORK,VOICE:+34689872037
+EMAIL;TYPE=WORK:info@testigostudio.com
+URL:https://testigostudio.com
+URL:https://instagram.com/testigo_studio
+END:VCARD
