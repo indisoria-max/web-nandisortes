@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Barberis;Cate;;;
+FN:Cate Barberis
+ORG:Testigo Studio
+TITLE:Responsable de Comunicación
+TEL;TYPE=WORK,VOICE:+34689872037
+EMAIL;TYPE=WORK:info@testigostudio.com
+URL:https://testigostudio.com
+URL:https://instagram.com/testigo_studio
+END:VCARD
